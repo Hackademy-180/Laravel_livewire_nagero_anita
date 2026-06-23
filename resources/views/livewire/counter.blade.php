@@ -12,6 +12,8 @@
             +1
         </button>
 
+
+        <!-- wireclick come onclick di js, in++ fa scattare fn d'aumento al counter! -->
         <button class="btn btn-danger " wire:click="decrease">
             -1
         </button>

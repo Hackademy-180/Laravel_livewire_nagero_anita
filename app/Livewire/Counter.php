@@ -1,5 +1,5 @@
 <?php
-
+// FUNZIONI METODI CHIAMATI ACTIONS, IN FINE OTTERRAI IL RENDER!!
 namespace App\Livewire;
 
 use Livewire\Component;

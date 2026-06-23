@@ -3,7 +3,7 @@
 
 <x-layout>
 
-
+<x-navbar />
 
 <div class="container-fluid mt-4">
   <div class="row justify-content-center g-2 mt-2 align-items-center d-flex">
@@ -31,4 +31,8 @@
     </div>
   </div>
 </div>
+
+
+
+<x-footer />
 </x-layout>

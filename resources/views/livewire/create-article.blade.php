@@ -1,7 +1,9 @@
 <div>
+    <h1 class="text-center mb-4">Crea Articolo</h1>
 
-    <div class="container-fulid  my-5">
-        <div class="row justify-content-center">
+    <div class="container my-3 px-3 py-3 me-4">
+        <div class="row">
+            
             <div class="col-12 col-md-6">
 {{-- al attributo form inserimento di un sostitutivo del action,
  fa 1 fnz (ex.store, save;--)  COLLEGO UNA COLLECTION!--}}
@@ -13,7 +15,7 @@
       </div>
       @endif --}}
             
-<form class="d-flex shadow p-5 rounded-5 bg-secondary" wire:submit="store">
+<form class="form fs-3 d-flex shadow p-5 rounded-5 bg-secondary" wire:submit="store">
 <div> @error('title') {{ $message }} @enderror</div>
 
                 
@@ -49,3 +51,10 @@
         </div>
     </div>
 </div>
+
+
+
+
+{{-- @error('title') <span class="text-danger">{{ $message }}</span> @enderror
+@error('subtitle') <span class="text-danger">{{ $message }}</span> @enderror
+@error('body') <span class="text-danger">{{ $message }}</span> @enderror --}}

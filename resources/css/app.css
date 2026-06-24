@@ -10,3 +10,59 @@
 
 
 @import 'bootstrap/dist/css/bootstrap.min.css';
+
+.form{
+
+    height: 400px;
+    width: 860px;
+    gap: 3px;
+    border-radius: 20px;
+    border:4px double gray;
+}
+
+
+
+
+/* Navbar compatta */
+.navbar {
+    height: 70px;
+
+}
+
+/* Link centrati */
+.navbar-nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Testo bianco */
+.navbar .nav-link {
+    color: white !important;
+ 
+}
+
+/* Hover effetto rosso/arancio */
+.navbar .nav-link:hover {
+    color: orangered !important;
+    transition: 0.3s;
+}
+
+/* Logo allineato */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+
+
+.footer {
+position: sticky;
+ margin-top: auto;
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 10px;
+border-top: 2px yellowgreen;
+}

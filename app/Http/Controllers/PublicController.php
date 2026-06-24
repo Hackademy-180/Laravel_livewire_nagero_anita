@@ -12,4 +12,11 @@ class PublicController extends Controller
     {
         return view('welcome'); 
     }
+
+
+    // nuova vista e pagina
+    public function posts()
+    {
+        return view('posts');
+    }
 }

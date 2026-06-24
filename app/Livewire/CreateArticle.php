@@ -14,31 +14,32 @@ use Livewire\Component;
 class CreateArticle extends Component
 {
 
+    // #[Validate('required|min:5', message: 'Il titolo è troppo corto')]
+
+
+    #[Validate(['required', 'min:5'], message: ['required'=> 'Il titolo è obbligatorio',
+    'min'=>'Il titolo ha per oblligo 5 caratteri'])]
+    public $title;
+
+    #[Validate(['required', 'min:3'])]
+    public $subtitle;
+
+    #[Validate(['required', 'min:3'])]
+    public $body;
 
 
 
-    #[Validate('required', message: 'Il titolo è obbligatorio')]
-    #[Validate('required|min:5', message: 'Il titolo è troppo corto')]
-
-public $title;
-    #[Validate('required|min:3')]
-public $subtitle;
-    #[Validate('required|min:3')]
-public $body;
-
-
-
-// associo al campo input /Valore che Ut inserisce e valorizzare i  valori publici con ciò che noi faremo di riempimento, 
-// livewire ha un modo di associare 
-// comp- tag.input ad 1 attributo di livewire,direttiva 
-// ed è wire:model:permette l'associazione di un attributo che nostro, valorizzare i campi input con le PROPIETA'!
-// wire_model  COLLEGO ATTRIBUTI fa da gancio per valorizzare attrib publici del form
+    // associo al campo input /Valore che Ut inserisce e valorizzare i  valori publici con ciò che noi faremo di riempimento, 
+    // livewire ha un modo di associare 
+    // comp- tag.input ad 1 attributo di livewire,direttiva 
+    // ed è wire:model:permette l'associazione di un attributo che nostro, valorizzare i campi input con le PROPIETA'!
+    // wire_model  COLLEGO ATTRIBUTI fa da gancio per valorizzare attrib publici del form
 
 
 
 
 
-public function store(){
+    public function store(){
 $this->validate();
 Article::create([
 
@@ -48,7 +49,7 @@ Article::create([
 
 ]);
 
-$this->claearForm();
+$this->clearForm();
 
 // CONCATENDO ALTRE OP DENTRO LA STSSA FN
 
